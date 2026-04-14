@@ -46,7 +46,7 @@ void CPU(char *mem){
 unsigned int CPU_fetchCode(char *mem, int codeOffset){
     unsigned int machineCode = 0;
 
-    // read one 32-bit instruction from memory
+    // getting instruction from memory using read_dword
     machineCode = read_dword(mem, codeOffset);
 
     return machineCode;
